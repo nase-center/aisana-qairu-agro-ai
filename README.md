@@ -1,6 +1,5 @@
-# Applied agricultural AI research specifications/agenda for Qazaq AI Research University and AI-Sana. Fostering collaborative R&amp;D in multi-model AI architectures and trustworthy, science-validated advisory systems.
-# 🇰🇿 Qazaq AI Research University & Program "AI-Sana"
-## Applied Agricultural AI Research Agenda & Engineering Specification
+# 🇰🇿  Program "AI-Sana" & qairu
+## Applied Agricultural AI Research Agenda/Engineering Specification.Fostering collaborative R&amp;D in multi-model AI architectures and trustworthy, science-validated advisory systems.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
