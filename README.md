@@ -10,7 +10,36 @@
 
 ---
 
+## 💡 Strategic Philosophy: Beyond Basic LLM Wrappers
 
+> [!IMPORTANT]
+> **Core Engineering Paradigm:**  
+> Delivering true agricultural intelligence requires moving beyond simplistic LLM wrappers and standard conversational bots. The NASEC architecture integrates **generative AI, vision transformers, mechanistic biophysical models (APSIM), macro-economic solvers (GTAP), and formal knowledge graphs (NASEC-AgroKG)** into an evidence-grounded, multi-expert ecosystem.
+
+---
+
+## 🎯 Target Domain Applications
+
+The platform delivers **6 core specialized application modules** tailored for Kazakhstan's agricultural domain:
+
+| Application Module | Core Purpose & Functionality |
+| :--- | :--- |
+| 🧑‍🌾 **Farmer AI Assistant** | Answer agricultural questions, analyze field images, and provide evidence-based agronomic recommendations. |
+| 🩺 **Crop Diagnosis System** | Detect and diagnose plant diseases, pest infestations, and environmental crop stress. |
+| 🧬 **Breeding AI Assistant** | Support crop breeding through genetic, phenotypic, and experimental trial data analysis. |
+| 🌍 **Soil & Climate Intelligence** | Integrate soil chemical analysis, satellite climate data, and scientific models for land assessment. |
+| 📈 **Yield Prediction System** | Forecast crop yields using AI algorithms combined with biophysical simulation models. |
+| 🔬 **Agricultural Research Assistant** | Support researchers in analyzing scientific data, synthesizing literature findings, and coordinating computational models. |
+
+---
+
+## 🔬 Research Objective
+
+```text
+Develop a modular, model-agnostic Agricultural Mixture-of-Experts (MoE) architecture 
+tailored for Kazakhstan's agricultural domain that combines specialized agricultural experts 
+through adaptive routing and can operate with different foundation LLMs, 
+including in offline, resource-constrained edge environments.
 
 # 🔬 Research Tasks & Relevant Scientific Publications
 
