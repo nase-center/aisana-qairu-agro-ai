@@ -13,107 +13,57 @@
 
 ---
 
+# 🔬 Agricultural AI Research Agenda: MoE Architecture & Scientific Publications
 
-
-## 📋 Table of Contents
-- [Executive Abstract & System Vision](#-executive-abstract--system-vision)
-- [System Architecture Overview](#-system-architecture-overview)
-- [Research Tracks & Engineering Specifications](#-research-tracks--engineering-specifications)
-  - [Track 1: Multi-Model Architecture & Cross-Domain Orchestration](#-track-1-multi-model-architecture--cross-domain-orchestration)
-  - [Track 2: Dynamic Intent Parsing & Adaptive Expert Routing (MoE)](#-track-2-dynamic-intent-parsing--adaptive-expert-routing-moe)
-  - [Track 3: Hybrid Neuro-Symbolic Verification & Scientific Synchronization](#-track-3-hybrid-neuro-symbolic-verification--scientific-synchronization)
-  - [Track 4: Foundation-Model-Agnostic Abstraction & Edge/CPU Optimization](#-track-4-foundation-model-agnostic-abstraction--edgecpu-optimization)
-- [Project Directory Layout](#-project-directory-layout)
-- [Getting Started & Local Setup](#-getting-started--local-setup)
-- [Contribution & Issue Tracking Protocol](#-contribution--issue-tracking-protocol)
-- [Citation & Academic Reference](#-citation--academic-reference)
-- [License](#-license)
+> **Research Objective:**  
+> Develop a modular, model-agnostic Agricultural MoE architecture that combines specialized agricultural experts through adaptive routing and can operate with different foundation LLMs, including in offline, CPU-based environments.
 
 ---
 
-## 💡 Executive Abstract & System Vision
+## 📋 Research Tasks & Relevant Scientific Publications
 
-> [!IMPORTANT]
-> **Mission Statement:** Commercial generative AI systems and unconstrained Large Language Models (LLMs) are prone to domain hallucinations, producing agronomically invalid recommendations that risk crop yield failure. This repository establishes a **domain-grounded, science-backed research specification** to transition from speculative generative chat-bots to **physically consistent, trustworthy agricultural intelligence systems**.
-
-This research agenda defines the theoretical and engineering framework for constructing a **heterogeneous multi-model system** for agriculture and natural resource management. By synthesizing LLMs, computer vision engines, deterministic bio-physical simulators, and formal SHACL/OWL knowledge verification layers, the framework guarantees:
-
-1. **Deterministic Verification:** Zero tolerance for domain hallucinations via biophysical audit rules.
-2. **Heterogeneous Orchestration:** Seamless state alignment between macro-economic frameworks (GTAP) and agronomic solvers (APSIM).
-3. **Adaptive MoE Routing:** Sub-second dispatching of multimodal queries to specialized micro-experts.
-4. **Edge Readiness:** Quantized, offline-capable model execution for low-connectivity rural environments.
-
----
-# 🔬 Agricultural AI Research Agenda & Tasks (GitHub Specification)
-
-### 📌 1. Agricultural Expert Model Integration
-**Description:**  
-Development of a modular architecture for integrating independent agricultural AI models, LLMs, Vision AI, mathematical, and statistical models into a unified expert system. Providing a standardized interface for connection, interaction, and context/result propagation between models.
-
-**Research Foundation & Literature:**
-1. **A Framework for AI-Integrated Models to Assess Agricultural Resilience** (2026)  
-   *Reference:* DOI 10.3389/fsufs.2026.1924646  
-   *Focus:* Integration of macro-economic GTAP and agronomic APSIM models via AI orchestration.
-2. **AgriWorld: A Geospatial Simulation Framework for LLM Agents** (2026)  
-   *Reference:* arXiv 2602.15325  
-   *Focus:* Integration of LLMs with geospatial tools, simulators, and agricultural numerical solvers.
-3. **BOLE: A Knowledge-Enhanced Multi-Agent Framework for Intelligent Genomic Breeding** (2026)  
-   *Reference:* DOI 10.64898/2026.02.04.703673  
-   *Focus:* Knowledge-augmented multi-agent orchestration for genomic selection workflows.
+| # | Research Task | Description | Relevant Scientific Publications |
+| :--- | :--- | :--- | :--- |
+| **1** | **Agricultural MoE Layer Development** | Research and develop a specialized Agricultural Mixture-of-Experts (MoE) Layer, including domain-specific experts and an adaptive gating mechanism for dynamic expert selection and combination across agricultural tasks. | 1. **Application of Mixture of Experts Models for the Recognition of Pests and Diseases in Maize** (2025) — agricultural MoE and expert routing.<br>2. **Cross-Architectural Mixture-of-Experts with Adaptive Soft Routing for Plant Leaf Disease Classification** (2026) — adaptive routing across different neural architectures.<br>3. **Plant Disease Classification in the Wild Using Vision Transformers and Mixture of Experts** (2025) — vision-based expert selection for plant disease diagnosis.<br>4. **Multimodal Agricultural Agent Architecture (MA3)** (2025) — agricultural model and tool selection. |
+| **2** | **Model-Agnostic Architecture** | Develop a modular architecture that enables the Agricultural MoE Layer to work with different foundation LLMs without modifying their original weights or core architecture. | 1. **RouteLLM** (2024) — trainable routing between different LLMs.<br>2. **HuggingGPT** (2023) — LLM-based coordination of external AI models.<br>3. **MRKL Systems** (2022) — modular integration of LLMs and specialized expert systems. |
+| **3** | **Hybrid AI and Scientific Model Orchestration** | Explore the coordination of LLMs, ML/Vision models, mathematical and statistical models, simulators and scientific knowledge systems, enabling information exchange and combined reasoning across different agricultural domains. | 1. **A Framework for AI-Integrated Models to Assess Agricultural Resilience** (2026) — integration of APSIM, GTAP and AI orchestration.<br>2. **AgriWorld** (2026) — LLM agents and agricultural computational tools.<br>3. **BOLE: A Knowledge-Enhanced Multi-Agent Framework for Intelligent Genomic Breeding** (2026) — multi-agent framework for genomic breeding.<br>4. **Bridging Agronomic Science and Context-Specific Farm-Level Advisory** (2026) — integration of LLMs and agronomic models. |
+| **4** | **Efficient Edge Deployment** | Optimize the proposed architecture for resource-constrained environments, enabling efficient inference and autonomous operation on CPU-based devices without permanent internet connectivity. | 1. **RouteLLM** (2024) — efficient routing between models.<br>2. **HuggingGPT** (2023) — modular orchestration of external models.<br>3. **MRKL Systems** (2022) — modular architecture for combining specialized systems. |
 
 ---
 
-### 📌 2. Adaptive Agricultural Expert Router
-**Description:**  
-Development of a trainable intelligent Router that analyzes user query intent and dynamically dispatches tasks to one or more specialized agricultural expert models. Researching routing strategies, parallel and sequential execution pipelines, result aggregation, and confidence scoring.
+## 📌 Detailed Breakdown
 
-**Research Foundation & Literature:**
-1. **Multimodal Agricultural Agent Architecture (MA3)** (2025)  
-   *Reference:* arXiv 2504.04789  
-   *Focus:* Context-aware tool and expert selection mechanism for multimodal agricultural queries.
-2. **AgriDoctor: Dynamic Task-Routing in Agricultural Diagnostic Pipelines** (2025)  
-   *Reference:* arXiv 2509.17044  
-   *Focus:* Tripartite routing architecture balancing image classification, object detection, and knowledge retrieval.
-3. **Application of Mixture of Experts Models for Pests and Diseases Recognition** (2025)  
-   *Reference:* DOI 10.1016/j.array.2025.100502  
-   *Focus:* MoE gating framework and specialized expert routing for plant pathology diagnostic sub-models.
-4. **Cross-Architectural Mixture-of-Experts with Adaptive Soft Routing** (2026)  
-   *Reference:* DOI 10.1016/j.array.2026.101261  
-   *Focus:* Adaptive soft routing mechanisms across heterogeneous neural backbone models.
+### 📌 Task 1: Agricultural MoE Layer Development
+* **Description:** Research and develop a specialized Agricultural Mixture-of-Experts (MoE) Layer, including domain-specific experts and an adaptive gating mechanism for dynamic expert selection and combination across agricultural tasks.
+* **Relevant Literature & Foundations:**
+  1. *Application of Mixture of Experts Models for the Recognition of Pests and Diseases in Maize* (2025) — agricultural MoE and expert routing.
+  2. *Cross-Architectural Mixture-of-Experts with Adaptive Soft Routing for Plant Leaf Disease Classification* (2026) — adaptive routing across different neural architectures.
+  3. *Plant Disease Classification in the Wild Using Vision Transformers and Mixture of Experts* (2025) — vision-based expert selection for plant disease diagnosis.
+  4. *Multimodal Agricultural Agent Architecture (MA3, 2025)* — agricultural model and tool selection.
 
----
+### 📌 Task 2: Model-Agnostic Architecture
+* **Description:** Develop a modular architecture that enables the Agricultural MoE Layer to work with different foundation LLMs without modifying their original weights or core architecture.
+* **Relevant Literature & Foundations:**
+  1. *RouteLLM* (2024) — trainable routing between different LLMs.
+  2. *HuggingGPT* (2023) — LLM-based coordination of external AI models.
+  3. *MRKL Systems* (2022) — modular integration of LLMs and specialized expert systems.
 
-### 📌 3. Hybrid AI and Scientific Model Orchestration
-**Description:**  
-Development of a co-execution runtime leveraging LLMs, ML/Vision models, mathematical and statistical solvers, physical simulators, and domain knowledge graphs. Ensuring parameter mapping and state synchronization across models, biophysical constraint verification, and synthesis of science-backed recommendations.
+### 📌 Task 3: Hybrid AI and Scientific Model Orchestration
+* **Description:** Explore the coordination of LLMs, ML/Vision models, mathematical and statistical models, simulators and scientific knowledge systems, enabling information exchange and combined reasoning across different agricultural domains.
+* **Relevant Literature & Foundations:**
+  1. *A Framework for AI-Integrated Models to Assess Agricultural Resilience* (2026) — integration of APSIM, GTAP and AI orchestration.
+  2. *AgriWorld* (2026) — LLM agents and agricultural computational tools.
+  3. *BOLE: A Knowledge-Enhanced Multi-Agent Framework for Intelligent Genomic Breeding* (2026) — multi-agent framework for genomic breeding.
+  4. *Bridging Agronomic Science and Context-Specific Farm-Level Advisory* (2026) — integration of LLMs and agronomic models.
 
-**Research Foundation & Literature:**
-1. **A Framework for AI-Integrated Models to Assess Agricultural Resilience** (2026)  
-   *Reference:* DOI 10.3389/fsufs.2026.1924646  
-   *Focus:* Sequential execution protocol between macro-economic and agronomic simulation models.
-2. **AgriWorld: Simulation-Driven Agentic Validation** (2026)  
-   *Reference:* arXiv 2602.15325  
-   *Focus:* Execution of complex agricultural computational tasks via LLM agents and external tools.
-3. **BOLE: Multi-Agent Symbolic Knowledge Enforcement** (2026)  
-   *Reference:* DOI 10.64898/2026.02.04.703673  
-   *Focus:* Multi-agent coordination and symbolic knowledge integration for genomic breeding tools.
-4. **Bridging Agronomic Science and Context-Specific Advisory** (2026)  
-   *Reference:* DOI 10.3389/frai.2026.1808028  
-   *Focus:* Reconciling generative LLM outputs with domain-proven agronomic science models.
+### 📌 Task 4: Efficient Edge Deployment
+* **Description:** Optimize the proposed architecture for resource-constrained environments, enabling efficient inference and autonomous operation on CPU-based devices without permanent internet connectivity.
+* **Relevant Literature & Foundations:**
+  1. *RouteLLM* (2024) — efficient routing between models.
+  2. *HuggingGPT* (2023) — modular orchestration of external models.
+  3. *MRKL Systems* (2022) — modular architecture for combining specialized systems.
 
 ---
 
-### 📌 4. LLM-Agnostic and Edge Deployment
-**Description:**  
-Development of a portable abstraction architecture allowing the Agricultural Expert Router to interface with diverse foundational LLMs without modifying their underlying model weights. Research into decoupled expert model updates, computational optimization, and offline CPU edge execution for low-connectivity rural environments.
-
-**Research Foundation & Literature:**
-1. **RouteLLM: Learning to Route Between Large Language Models** (2024)  
-   *Reference:* arXiv 2406.18665  
-   *Focus:* Preference-driven routing mechanisms for optimizing model inference efficiency across LLMs.
-2. **HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face** (2023)  
-   *Reference:* arXiv 2303.17580  
-   *Focus:* Controller framework utilizing LLMs to plan, route, and execute domain-specific sub-models.
-3. **MRKL Systems: Modular Reasoning, Knowledge and Language** (2022)  
-   *Reference:* arXiv 2205.00445  
-   *Focus:* Modular architecture combining symbolic tools, neural modules, and core language models.
+> [!NOTE]  
+> **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment and CPU-only operation should be treated as additional research requirements.
