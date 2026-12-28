@@ -6,7 +6,7 @@
 
 ---
 > **Initiative Context:** State Program "AI-Sana"  
-> **Academic Partners:** Qazaq AI Research University, National Universities (KazNU, ENU, Satbayev), and Cross-Institutional CS/AI Research Labs  
+> **Academic Partners:** Universities (QAIRU, KazNU, ENU, Satbayev), Developers, AI Research Labs  
 
 ---
 
