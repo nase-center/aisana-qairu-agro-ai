@@ -54,7 +54,7 @@
 > [!NOTE]  
 > **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment and CPU-only operation should be treated as additional research requirements.
 >
-> 🔬 Research Tasks & Relevant Scientific Publications
+🔬 Research Tasks & Relevant Scientific Publications
 Summary Matrix
 | # | Research Task | Core Focus | Publications Covered | | :-: | :--- | :--- | :-: | | 1 | Agricultural MoE Architecture Development | Dynamic gating, multi-model orchestration & specialized experts | 6 Papers (2025–2026) | | 2 | Model-Agnostic Architecture | Decoupled controller interface for hot-swapping foundation LLMs | 3 Papers (2022–2024) | | 3 | Efficient Edge Deployment | CPU quantization, latency reduction & offline rural operation | 3 Papers (2022–2024) |
 
@@ -85,48 +85,3 @@ MRKL Systems (2022) — modular architecture for specialized systems.
 📌 Methodological Note
 [!WARNING] Architectural Precondition:
 The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment and CPU-only operation should be treated as additional research requirements.
-
-📁 Repository Structure
-aisana-qairu-agro-ai/
-├── .github/
-│   └── ISSUE_TEMPLATE/       # GitHub Issue templates for Research Tracks 1-3
-├── docs/
-│   ├── architecture/         # Architectural Decision Records (ADRs)
-│   └── references/           # Literature synthesis & DOI index
-├── src/
-│   ├── moe_router/           # Adaptive gating mechanism & routing logic
-│   ├── controller/           # Model-agnostic LLM abstraction layer
-│   ├── experts/              # Specialized domain experts (Vision, APSIM, GTAP)
-│   └── edge/                 # CPU quantization & offline execution scripts
-├── tests/                    # Unit, integration, and biophysical tests
-├── LICENSE                   # MIT License
-└── README.md                 # Project Specification Document
-🚀 Getting Started & Setup
-Prerequisites
-Python 3.10+
-Git
-# Clone the repository
-git clone git@github.com:nase-center/aisana-qairu-agro-ai.git
-cd aisana-qairu-agro-ai
-
-# Set up virtual environment
-python3 -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install development dependencies
-pip install --upgrade pip
-pip install -r requirements.txt
-📑 Citation & Academic Reference
-If you use this research agenda or architecture specification in your academic work, please cite:
-
-@techreport{nasec_qairu_aisana_2026,
-  author       = {{National Agrarian Science and Education Center (NASEC)}},
-  title        = {Applied Agricultural AI Research Agenda \& Engineering Specification: MoE Architecture},
-  institution  = {Qazaq AI Research University \& State Program "AI-Sana"},
-  year         = {2026},
-  number       = {Directive 2.4.2}
-}
-📜 License
-Distributed under the MIT License. See LICENSE for details.
-
-
