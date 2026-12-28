@@ -2,9 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Directive 2.4.2]([suspicious link removed])](#-executive-abstract--system-vision)
-[![Program AI-Sana]([suspicious link removed])](https://nasec.kz/ru/#/)
-[![Institution NASEC]([suspicious link removed])](https://nasec.kz/ru/#/)
+[![Institution NASEC]([suspicious link removed])](https://nasec.kz)
 
 > **Repository:** `aisana-qairu-agro-ai`  
 > **Initiative Context:** State Program "AI-Sana" | Presidential Directive 2.4.2  
