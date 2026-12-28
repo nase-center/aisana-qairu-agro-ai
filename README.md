@@ -38,6 +38,7 @@
 
 
 > [!NOTE]  
-> **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment should be treated as additional research requirements.
+> **Methodological Scope:**  
+> The cited references provide foundational precedents for individual architectural modules. They do not constitute an exhaustive boundary nor a complete implementation of the NASEC specification. This literature baseline will evolve with ongoing and future research; researchers are explicitly encouraged to extend their work beyond these cited foundations
 ---
 
