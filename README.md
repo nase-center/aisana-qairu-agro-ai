@@ -13,19 +13,6 @@
 
 ---
 
-## 💡 Executive Overview & Research Objective
-
-> [!IMPORTANT]
-> **Research Objective:**  
-> Develop a modular, model-agnostic **Agricultural Mixture-of-Experts (MoE)** architecture that combines specialized agricultural experts through adaptive routing and can operate with different foundation LLMs, including in **offline, CPU-based environments**.
-
----
-# 🔬 Agricultural AI Research Agenda: MoE Architecture & Scientific Publications
-
-> **Research Objective:**  
-> Develop Agricultural MoE architecture that combines specialized agricultural experts through adaptive routing. a modular, model-agnostic  and can operate with different foundation LLMs, including in offline.
-
----
 
 
 # 🔬 Research Tasks & Relevant Scientific Publications
