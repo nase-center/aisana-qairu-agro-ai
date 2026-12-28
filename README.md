@@ -1,4 +1,4 @@
-## Applied Agricultural AI Research Agenda/Engineering Specification.Fostering collaborative R&amp;D in multi-model AI architectures and trustworthy, science-validated advisory systems.
+## Applied Agricultural AI Research Agenda/Engineering Specification.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
