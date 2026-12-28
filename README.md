@@ -13,6 +13,8 @@
 
 ---
 
+
+
 ## 📋 Table of Contents
 - [Executive Abstract & System Vision](#-executive-abstract--system-vision)
 - [System Architecture Overview](#-system-architecture-overview)
@@ -42,30 +44,3 @@ This research agenda defines the theoretical and engineering framework for const
 4. **Edge Readiness:** Quantized, offline-capable model execution for low-connectivity rural environments.
 
 ---
-
-## 🏗️ System Architecture Overview
-
-```text
-                                  [ User Query / Sensor Data / Satellite Feed ]
-                                                       │
-                                                       ▼
-                             ┌──────────────────────────────────────────────────┐
-                             │  Track 2: Intent Parsing & Adaptive MoE Routing  │
-                             └─────────────────────────┬────────────────────────┘
-                                                       │
-                           ┌───────────────────────────┼───────────────────────────┐
-                           ▼                           ▼                           ▼
-            ┌──────────────────────────────┐ ┌───────────────────┐ ┌──────────────────────────────┐
-            │ Track 1: Multi-Model Solvers │ │ Vision & CNN/ViT  │ │ Track 4: Quantized Edge LLMs │
-            │ (GTAP / APSIM / GIS Engines) │ │ (Pathology/Pheno) │ │ (ONNX / GGUF Runtimes)       │
-            └──────────────┬───────────────┘ └─────────┬─────────┘ └──────────────┬───────────────┘
-                           │                           │                          │
-                           └───────────────────────────┼──────────────────────────┘
-                                                       │
-                                                       ▼
-                             ┌──────────────────────────────────────────────────┐
-                             │ Track 3: Neuro-Symbolic Verification (SHACL/OWL) │
-                             └─────────────────────────┬────────────────────────┘
-                                                       │
-                                                       ▼
-                                   [ Verified Science-Backed Advisory Output ]
