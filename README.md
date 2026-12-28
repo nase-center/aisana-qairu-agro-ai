@@ -3,8 +3,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
-[![Directive 2.4.2]([suspicious link removed])](#-initiative-context)
-[![Program AI-Sana]([suspicious link removed])](#-initiative-context)
 
 ---
 > **Repository:** `aisana-qairu-agro-ai`  
