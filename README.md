@@ -12,7 +12,28 @@
 > **Target Academic Partners:** Qazaq AI Research University, National Universities (KazNU, ENU, Satbayev), and Cross-Institutional CS/AI Research Labs  
 
 ---
+## 📋 Table of Contents
+- [Executive Overview & Research Objective](#-executive-overview--research-objective)
+- [System Architecture Overview](#-system-architecture-overview)
+- [Research Tasks & Relevant Scientific Publications](#-research-tasks--relevant-scientific-publications)
+  - [Track 1: Agricultural MoE Architecture Development](#-track-1-agricultural-moe-architecture-development)
+  - [Track 2: Model-Agnostic Architecture](#-track-2-model-agnostic-architecture)
+  - [Track 3: Efficient Edge Deployment](#-track-3-efficient-edge-deployment)
+- [Methodological Note](#-methodological-note)
+- [Repository Structure](#-repository-structure)
+- [Getting Started & Setup](#-getting-started--setup)
+- [Citation & Academic Reference](#-citation--academic-reference)
+- [License](#-license)
 
+---
+
+## 💡 Executive Overview & Research Objective
+
+> [!IMPORTANT]
+> **Research Objective:**  
+> Develop a modular, model-agnostic **Agricultural Mixture-of-Experts (MoE)** architecture that combines specialized agricultural experts through adaptive routing and can operate with different foundation LLMs, including in **offline, CPU-based environments**.
+
+---
 # 🔬 Agricultural AI Research Agenda: MoE Architecture & Scientific Publications
 
 > **Research Objective:**  
