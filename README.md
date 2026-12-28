@@ -10,13 +10,6 @@
 
 ---
 
-## 🔬 Research Objective
-
-```text
-Develop a modular, model-agnostic Agricultural Mixture-of-Experts (MoE) architecture 
-tailored for Kazakhstan's agricultural domain that combines specialized agricultural experts 
-through adaptive routing and can operate with different foundation LLMs, 
-including in offline, resource-constrained edge environments.
 
 # 🔬 Research Tasks & Relevant Scientific Publications
 
