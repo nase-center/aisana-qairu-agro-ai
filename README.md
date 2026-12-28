@@ -1,4 +1,3 @@
-# 🇰🇿  Program "AI-Sana" & qairu
 ## Applied Agricultural AI Research Agenda/Engineering Specification.Fostering collaborative R&amp;D in multi-model AI architectures and trustworthy, science-validated advisory systems.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -8,7 +7,7 @@
 [![Institution NASEC]([suspicious link removed])](https://nasec.kz/ru/#/)
 
 > **Repository:** `aisana-qairu-agro-ai`  
-> **Initiative Context:** State Program "AI-Sana" | Presidential Directive 2.4.2  
+> **Initiative Context:** State Program "AI-Sana" & QAIRU | Presidential Directive 2.4.2  
 > **Lead Academic & Coordination Partner:** National Agrarian Science and Education Center (NASEC)  
 > **Target Academic Partners:** Qazaq AI Research University, National Universities (KazNU, ENU, Satbayev), and Cross-Institutional CS/AI Research Labs  
 
