@@ -38,6 +38,6 @@
 
 
 > [!NOTE]  
-> **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment and CPU-only operation should be treated as additional research requirements.
+> **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment should be treated as additional research requirements.
 ---
 
