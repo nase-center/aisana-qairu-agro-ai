@@ -23,7 +23,7 @@
 # 🔬 Agricultural AI Research Agenda: MoE Architecture & Scientific Publications
 
 > **Research Objective:**  
-> Develop a modular, model-agnostic Agricultural MoE architecture that combines specialized agricultural experts through adaptive routing and can operate with different foundation LLMs, including in offline, CPU-based environments.
+> Develop Agricultural MoE architecture that combines specialized agricultural experts through adaptive routing. a modular, model-agnostic  and can operate with different foundation LLMs, including in offline.
 
 ---
 
