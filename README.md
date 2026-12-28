@@ -11,7 +11,7 @@
 ---
 
 
-# 🔬 Research Tasks & Relevant Scientific Publications
+# 🔬 Agenda/Engineering Specification & Relevant Scientific Publications
 
 | # | Research Task | Relevant Scientific Publications |
 | :--- | :--- | :--- |
