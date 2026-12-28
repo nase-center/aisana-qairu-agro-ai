@@ -53,7 +53,8 @@
 
 > [!NOTE]  
 > **Methodological Note:** The cited studies provide relevant research foundations and examples of individual architectural components. They do not necessarily implement the complete proposed NASEC architecture. Edge deployment and CPU-only operation should be treated as additional research requirements.
->
+---
+
 🔬 Research Tasks & Relevant Scientific Publications
 Summary Matrix
 | # | Research Task | Core Focus | Publications Covered | | :-: | :--- | :--- | :-: | | 1 | Agricultural MoE Architecture Development | Dynamic gating, multi-model orchestration & specialized experts | 6 Papers (2025–2026) | | 2 | Model-Agnostic Architecture | Decoupled controller interface for hot-swapping foundation LLMs | 3 Papers (2022–2024) | | 3 | Efficient Edge Deployment | CPU quantization, latency reduction & offline rural operation | 3 Papers (2022–2024) |
