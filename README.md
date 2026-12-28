@@ -2,8 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![[Institution NASEC](https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg)]([[suspicious link removed](https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg)])](https://nasec.kz)
-
+[![NASEC](https://nasec.kz/wp-content/themes/nasec-react/build/assets/nasec-logo-ru-D1DfxMg_.svg)](https://nasec.kz)
 > **Repository:** `aisana-qairu-agro-ai`  
 > **Initiative Context:** State Program "AI-Sana" | Presidential Directive 2.4.2  
 > **Lead Academic & Coordination Partner:** National Agrarian Science and Education Center (NASEC)  
