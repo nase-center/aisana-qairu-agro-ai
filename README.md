@@ -6,7 +6,7 @@
 
 ---
 > **Initiative Context:** State Program "AI-Sana"  
-> **Academic Partners:** Universities (QAIRU, KazNU, ENU, Satbayev), Developers, AI Research Labs  
+> **Addressed Institutions:** Universities (QAIRU, KazNU, ENU, Satbayev), Developers, AI Research Labs  
 
 ---
 
